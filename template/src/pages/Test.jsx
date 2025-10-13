@@ -1,8 +1,10 @@
 import React from 'react'
+import TestComp from '../components/TestComp'
 
 function Test() {
   return (
-    <div>Test</div>
+    <> <TestComp/>
+    </>
   )
 }
 
