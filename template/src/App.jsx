@@ -10,8 +10,8 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/collab" element={<div>collab</div>} />
-        <Route path="/realtime" element={<RealTime/>} />
+        <Route path="/collab" element={<collab/>} />
+        <Route path="/realtime/:roomid" element={<RealTime/>} />
         <Route path="/" element={<Test />} />
       </Routes>
     </BrowserRouter>
