@@ -1,8 +1,11 @@
 import React from 'react'
+import RealTimeComp from '../components/RealTimeComp'
 
 function RealTime() {
   return (
-    <div>RealTime</div>
+    <>
+     <RealTimeComp />
+    </>
   )
 }
 

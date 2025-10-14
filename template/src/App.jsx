@@ -2,6 +2,7 @@ import { useState } from 'react'
 import Test from './pages/Test'
 
 import { BrowserRouter, Routes, Route } from "react-router";
+import RealTime from './pages/RealTime';
 
 function App() {
   const [count, setCount] = useState(0)
@@ -10,7 +11,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/collab" element={<div>collab</div>} />
-        <Route path="/realtime" element={<div>RealTime</div>} />
+        <Route path="/realtime" element={<RealTime/>} />
         <Route path="/" element={<Test />} />
       </Routes>
     </BrowserRouter>
